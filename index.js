@@ -1,0 +1,17 @@
+let code1 = 7 + 3;
+
+let code2 = 100 / 2 - 10;
+
+let code3 = (10 % 9) + 38;
+
+let message = "The vault has been secured, The combination is: ";
+
+let codeA = code1 + "-" + code2 + "-" + code3;
+
+let codeB = `${code1}-${code2}-${code3}`;
+
+console.log("codeA -->", codeA);
+
+console.log("codeB -->", codeB);
+
+console.log(codeA, codeB);
